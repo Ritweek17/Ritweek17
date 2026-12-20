@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="title desc">
+	<title id="title">Ritweek17 GitHub metrics</title>
+	<desc id="desc">GitHub profile summary and most used programming languages for Ritweek17.</desc>
+	<rect width="840" height="500" rx="18" fill="#0d1117" stroke="#30363d"/>
+	<text x="40" y="52" fill="#f0f6fc" font-size="24" font-weight="700">Ritweek Dubey</text>
+	<text x="40" y="76" fill="#8b949e" font-size="14">@Ritweek17 · Eager to learn new skills and improve my abilities as a Btech cse Student</text>
+	<rect x="40" y="100" width="370" height="62" rx="10" fill="#161b22" stroke="#30363d"/>
+	<text x="56" y="124" fill="#8b949e" font-size="11">PUBLIC ACTIVITY · LAST 30 DAYS</text>
+	<text x="56" y="148" fill="#3fb950" font-size="18" font-weight="700">91 public events</text>
+	<g>
+			<rect x="40" y="182" width="84" height="66" rx="10" fill="#161b22" stroke="#30363d"/>
+			<text x="82" y="213" fill="#f0f6fc" font-size="21" font-weight="700" text-anchor="middle">31</text>
+			<text x="82" y="233" fill="#8b949e" font-size="10" text-anchor="middle">Public repos</text>
+		</g>
+<g>
+			<rect x="135" y="182" width="84" height="66" rx="10" fill="#161b22" stroke="#30363d"/>
+			<text x="177" y="213" fill="#f0f6fc" font-size="21" font-weight="700" text-anchor="middle">1</text>
+			<text x="177" y="233" fill="#8b949e" font-size="10" text-anchor="middle">Stars earned</text>
+		</g>
+<g>
+			<rect x="230" y="182" width="84" height="66" rx="10" fill="#161b22" stroke="#30363d"/>
+			<text x="272" y="213" fill="#f0f6fc" font-size="21" font-weight="700" text-anchor="middle">4</text>
+			<text x="272" y="233" fill="#8b949e" font-size="10" text-anchor="middle">Forks</text>
+		</g>
+<g>
+			<rect x="325" y="182" width="84" height="66" rx="10" fill="#161b22" stroke="#30363d"/>
+			<text x="367" y="213" fill="#f0f6fc" font-size="21" font-weight="700" text-anchor="middle">2</text>
+			<text x="367" y="233" fill="#8b949e" font-size="10" text-anchor="middle">Followers</text>
+		</g>
+	<text x="40" y="270" fill="#8b949e" font-size="12">Updated 2026-12-20</text>
+	<text x="40" y="300" fill="#8b949e" font-size="12">31 original repositories</text>
+	<text x="445" y="124" fill="#8b949e" font-size="12" font-weight="700">MOST USED LANGUAGES</text>
+	<text x="445" y="146" fill="#c9d1d9" font-size="12">9.4 MB of code</text>
+	<g>
+			<text x="445" y="264" fill="#c9d1d9" font-size="13">JavaScript</text>
+			<text x="808" y="264" fill="#8b949e" font-size="12" text-anchor="end">51.6%</text>
+			<rect x="445" y="270" width="300" height="8" rx="4" fill="#21262d"/>
+			<rect x="445" y="270" width="155" height="8" rx="4" fill="#f1e05a"/>
+		</g>
+<g>
+			<text x="445" y="294" fill="#c9d1d9" font-size="13">TypeScript</text>
+			<text x="808" y="294" fill="#8b949e" font-size="12" text-anchor="end">37.1%</text>
+			<rect x="445" y="300" width="300" height="8" rx="4" fill="#21262d"/>
+			<rect x="445" y="300" width="111" height="8" rx="4" fill="#3178c6"/>
+		</g>
+<g>
+			<text x="445" y="324" fill="#c9d1d9" font-size="13">Python</text>
+			<text x="808" y="324" fill="#8b949e" font-size="12" text-anchor="end">5.2%</text>
+			<rect x="445" y="330" width="300" height="8" rx="4" fill="#21262d"/>
+			<rect x="445" y="330" width="16" height="8" rx="4" fill="#3572A5"/>
+		</g>
+<g>
+			<text x="445" y="354" fill="#c9d1d9" font-size="13">CSS</text>
+			<text x="808" y="354" fill="#8b949e" font-size="12" text-anchor="end">4.3%</text>
+			<rect x="445" y="360" width="300" height="8" rx="4" fill="#21262d"/>
+			<rect x="445" y="360" width="13" height="8" rx="4" fill="#563d7c"/>
+		</g>
+<g>
+			<text x="445" y="384" fill="#c9d1d9" font-size="13">HTML</text>
+			<text x="808" y="384" fill="#8b949e" font-size="12" text-anchor="end">1.0%</text>
+			<rect x="445" y="390" width="300" height="8" rx="4" fill="#21262d"/>
+			<rect x="445" y="390" width="6" height="8" rx="4" fill="#e34c26"/>
+		</g>
+<g>
+			<text x="445" y="414" fill="#c9d1d9" font-size="13">C++</text>
+			<text x="808" y="414" fill="#8b949e" font-size="12" text-anchor="end">0.5%</text>
+			<rect x="445" y="420" width="300" height="8" rx="4" fill="#21262d"/>
+			<rect x="445" y="420" width="6" height="8" rx="4" fill="#f34b7d"/>
+		</g>
+<g>
+			<text x="445" y="444" fill="#c9d1d9" font-size="13">EJS</text>
+			<text x="808" y="444" fill="#8b949e" font-size="12" text-anchor="end">0.3%</text>
+			<rect x="445" y="450" width="300" height="8" rx="4" fill="#21262d"/>
+			<rect x="445" y="450" width="6" height="8" rx="4" fill="#8b949e"/>
+		</g>
+</svg>
